@@ -14,10 +14,7 @@ const year = new Date().getFullYear();
           <p class="mt-6 max-w-sm text-sm leading-7 text-muted">
             把想法做成每天都在用的工具。一个小团队，做 Web 平台、桌面工具、移动应用与开源库。
           </p>
-          <a
-            class="link-underline mt-6 inline-block text-sm text-ink"
-            href="mailto:robot01@woyuxiaji.cn"
-          >
+          <a class="link-underline mt-6 inline-block text-sm text-ink" href="mailto:robot01@woyuxiaji.cn">
             robot01@woyuxiaji.cn
           </a>
         </div>
@@ -29,17 +26,13 @@ const year = new Date().getFullYear();
               <NuxtLink class="text-muted hover:text-ink" to="/projects/lantai">兰台</NuxtLink>
             </li>
             <li>
-              <NuxtLink class="text-muted hover:text-ink" to="/projects/static-hub"
-                >静态资源中心</NuxtLink
-              >
+              <NuxtLink class="text-muted hover:text-ink" to="/projects/static-hub">静态资源中心</NuxtLink>
             </li>
             <li>
               <NuxtLink class="text-muted hover:text-ink" to="/projects/dianmo">点墨</NuxtLink>
             </li>
             <li>
-              <NuxtLink class="text-muted hover:text-ink" to="/projects/wiredeck"
-                >WireDeck</NuxtLink
-              >
+              <NuxtLink class="text-muted hover:text-ink" to="/projects/wiredeck">WireDeck</NuxtLink>
             </li>
           </ul>
         </div>
@@ -47,19 +40,21 @@ const year = new Date().getFullYear();
         <div class="md:col-span-2">
           <p class="hud text-faint">更多</p>
           <ul class="mt-5 space-y-3 text-sm">
-            <li><NuxtLink class="text-muted hover:text-ink" to="/projects">全部项目</NuxtLink></li>
+            <li>
+              <NuxtLink class="text-muted hover:text-ink" to="/projects">全部项目</NuxtLink>
+            </li>
             <li>
               <NuxtLink class="text-muted hover:text-ink" to="/open-source">开源项目</NuxtLink>
             </li>
-            <li><NuxtLink class="text-muted hover:text-ink" to="/about">关于团队</NuxtLink></li>
-            <li><NuxtLink class="text-muted hover:text-ink" to="/contact">联系</NuxtLink></li>
             <li>
-              <a
-                class="text-muted hover:text-ink"
-                href="https://github.com/Rouarn"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <NuxtLink class="text-muted hover:text-ink" to="/about">关于团队</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink class="text-muted hover:text-ink" to="/contact">联系</NuxtLink>
+            </li>
+            <li>
+              <a class="text-muted hover:text-ink" href="https://github.com/Rouarn" target="_blank"
+                rel="noopener noreferrer">
                 GitHub
               </a>
             </li>
@@ -71,37 +66,28 @@ const year = new Date().getFullYear();
           <p class="mt-5 text-sm leading-7 text-muted">
             本站为静态站点，内容与代码公开。项目截图中的账号、地址与令牌均已打码。
           </p>
-          <a
-            class="link-underline mt-4 inline-flex items-center gap-1 text-sm text-ink"
-            href="https://github.com/Rouarn/vakao-studio"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a class="link-underline mt-4 inline-flex items-center gap-1 text-sm text-ink"
+            href="https://github.com/Rouarn/vakao-studio" target="_blank" rel="noopener noreferrer">
             查看本站源码
           </a>
         </div>
       </div>
 
       <div
-        class="flex flex-col gap-3 border-t border-line px-6 py-5 text-faint sm:flex-row sm:items-center sm:justify-between md:px-10"
-      >
+        class="flex flex-col gap-3 border-t border-line px-6 py-5 text-faint sm:flex-row sm:items-center sm:justify-between md:px-10">
         <p class="hud">© {{ year }} VaKao · 把想法做成工具</p>
         <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
-          <a
-            class="hud hover:text-ink"
-            href="https://beian.miit.gov.cn/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            豫ICP备2026046995号-1
+          <a class="hud hover:text-ink" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">
+            豫ICP备2024084155号-5
+          </a>
+          <a class="hud flex items-center gap-1.5 hover:text-ink"
+            href="https://beian.mps.gov.cn/#/query/webSearch?code=41172102000294" target="_blank" rel="noreferrer">
+            <img class="h-[18px] w-auto" src="/brand/beian-gongan.png" alt="公安备案" width="36" height="40" />
+            豫公网安备41172102000294号
           </a>
           <NuxtLink class="hud hover:text-ink" to="/about">关于</NuxtLink>
-          <a
-            class="hud hover:text-ink"
-            href="https://github.com/Rouarn/vakao-studio"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a class="hud hover:text-ink" href="https://github.com/Rouarn/vakao-studio" target="_blank"
+            rel="noopener noreferrer">
             OPEN SOURCE
           </a>
         </div>

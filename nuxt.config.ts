@@ -10,7 +10,7 @@ export default defineNuxtConfig({
     plugins: [tailwindcss()],
   },
   site: {
-    url: "https://woyuxiaji.cn",
+    url: "https://vakao.cn",
     name: "VaKao",
     description:
       "VaKao 是一个做 Web 平台、桌面工具与移动应用的小团队。把想法做成每天都在用的工具。",
